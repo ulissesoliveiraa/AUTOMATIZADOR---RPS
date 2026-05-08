@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+
+entrada/
+saida/
+modelos/
+*.xlsx
+*.xls
+
+.env
